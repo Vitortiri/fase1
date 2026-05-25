@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ceeeh7w1awt6s"]
+
+[ext_resource type="Script" uid="uid://dk2eh7l0lmxet" path="res://esconderijo.gd" id="1_skurs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wuj42"]
+size = Vector2(58, 34)
+
+[node name="Node2D" type="Node2D" unique_id=902604910]
+
+[node name="esconderijo" type="Area2D" parent="." unique_id=1005555437]
+script = ExtResource("1_skurs")
+id_do_esconderijo = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="esconderijo" unique_id=24073678]
+position = Vector2(166, -44)
+shape = SubResource("RectangleShape2D_wuj42")
